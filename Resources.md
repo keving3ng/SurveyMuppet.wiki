@@ -1,0 +1,1 @@
+Mongo: https://www.mongodb.com/compatibility/spring-boot
